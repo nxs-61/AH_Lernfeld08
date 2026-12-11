@@ -1,0 +1,19 @@
+# CI-Pipeline: Bei jedem Push und Pull Request laufen die Unit-Tests automatisch.
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code holen
+        uses: actions/checkout@v4
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit-Tests ausführen
+        run: python -m unittest -v

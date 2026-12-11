@@ -1,0 +1,134 @@
+[
+  {
+    "kategorie": "Informatik",
+    "frage": "Wofür steht die Abkürzung CPU?",
+    "antworten": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Control Power Unit"
+    ],
+    "richtig": 0
+  },
+  {
+    "kategorie": "Informatik",
+    "frage": "Welches Tool nutzt man für die Versionsverwaltung von Code?",
+    "antworten": [
+      "Excel",
+      "Git",
+      "Paint",
+      "Notepad"
+    ],
+    "richtig": 1
+  },
+  {
+    "kategorie": "Informatik",
+    "frage": "Was bedeutet CI in CI/CD?",
+    "antworten": [
+      "Code Inspection",
+      "Continuous Integration",
+      "Computer Interface",
+      "Central Internet"
+    ],
+    "richtig": 1
+  },
+  {
+    "kategorie": "Informatik",
+    "frage": "Welche Programmiersprache nutzt ihr in diesem Projekt?",
+    "antworten": [
+      "Python",
+      "Pascal",
+      "Cobol",
+      "Swift"
+    ],
+    "richtig": 0
+  },
+  {
+    "kategorie": "Informatik",
+    "frage": "Was macht der Befehl git commit?",
+    "antworten": [
+      "Löscht das Repo",
+      "Speichert Änderungen in der Versionshistorie",
+      "Startet das Programm",
+      "Schaltet den PC aus"
+    ],
+    "richtig": 1
+  },
+  {
+    "kategorie": "Allgemeinwissen",
+    "frage": "Was ist die Hauptstadt von Deutschland?",
+    "antworten": [
+      "Hamburg",
+      "München",
+      "Berlin",
+      "Köln"
+    ],
+    "richtig": 2
+  },
+  {
+    "kategorie": "Allgemeinwissen",
+    "frage": "Wie viele Minuten hat eine Stunde?",
+    "antworten": [
+      "30",
+      "45",
+      "60",
+      "100"
+    ],
+    "richtig": 2
+  },
+  {
+    "kategorie": "Allgemeinwissen",
+    "frage": "Welcher Planet ist der Sonne am nächsten?",
+    "antworten": [
+      "Venus",
+      "Merkur",
+      "Mars",
+      "Erde"
+    ],
+    "richtig": 1
+  },
+  {
+    "kategorie": "Allgemeinwissen",
+    "frage": "Welche Farbe entsteht aus Blau und Gelb?",
+    "antworten": [
+      "Grün",
+      "Rot",
+      "Lila",
+      "Orange"
+    ],
+    "richtig": 0
+  },
+  {
+    "kategorie": "Hamburg",
+    "frage": "An welchem Fluss liegt Hamburg?",
+    "antworten": [
+      "Rhein",
+      "Elbe",
+      "Donau",
+      "Main"
+    ],
+    "richtig": 1
+  },
+  {
+    "kategorie": "Hamburg",
+    "frage": "Wie heißt der bekannte Hamburger Hafen-Stadtteil mit der Reeperbahn?",
+    "antworten": [
+      "St. Pauli",
+      "Altona",
+      "Harburg",
+      "Blankenese"
+    ],
+    "richtig": 0
+  },
+  {
+    "kategorie": "Hamburg",
+    "frage": "Wie heißt die Konzerthalle am Hafen?",
+    "antworten": [
+      "Elbphilharmonie",
+      "Olympiastadion",
+      "Allianz Arena",
+      "Berghain"
+    ],
+    "richtig": 0
+  }
+]
