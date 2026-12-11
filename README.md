@@ -29,3 +29,60 @@ Tests ausführen: `python -m unittest -v`
 Schwierigkeitsstufen, Mehrspielermodus, Benutzerkonten, grafische Oberfläche oder Webversion.
 
 Weitere Dokumente: siehe Ordner `docs/`.
+
+
+INFO: 
+## Grafische Benutzeroberfläche (GUI)
+
+BrainBusters kann neben der Konsolenversion auch über eine
+grafische Benutzeroberfläche gespielt werden.
+
+Die Oberfläche wurde mit der Python-Bibliothek Tkinter
+entwickelt und verwendet die bestehende Spiellogik
+und Datenverwaltung.
+
+### GUI starten
+
+```bash
+python gui.py
+```
+
+Alternativ unter Windows:
+
+```bash
+py gui.py
+```
+
+### Funktionen der GUI
+
+- Hauptmenü mit Namenseingabe
+- Dynamische Kategorienauswahl
+- Vier anklickbare Antwortmöglichkeiten
+- Aktuelle Punkteanzeige
+- Countdown für den Zeitbonus
+- Fortschrittsbalken
+- Farbliche Markierung richtiger und falscher Antworten
+- Ergebnisbildschirm
+- Dauerhaft gespeicherte Rangliste
+- Spielabbruch und Neustart
+
+### Voraussetzungen
+
+- Python 3
+- Tkinter
+
+Es werden keine zusätzlichen externen Bibliotheken benötigt.
+
+### Projektstruktur
+
+- `gui.py`: Grafische Benutzeroberfläche
+- `main.py`: Konsolenversion
+- `spiellogik.py`: Spielregeln und Punkteberechnung
+- `daten.py`: Laden und Speichern der Daten
+
+### Tests
+
+Die bestehenden 10 automatisierten Tests der Spiellogik
+und Fragendaten wurden erfolgreich ausgeführt.
+Die grafische Oberfläche wurde manuell getestet.
+
